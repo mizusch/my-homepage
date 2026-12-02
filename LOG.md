@@ -28,6 +28,15 @@
 - githubのリポジトリを自分のPCに持ってくる
 - git status今の状態を確認とgit diff変更の確認をした
 - git add / git commit / git pushでgithubに変更を届ける流れをやった
+- a:hoverでマウスをのせたときの見た目を変えた
+- transitionで色がゆっくり変わるようにした
+- `<button>`で言語切り替えボタンを作った
+- `<script src="" defer>で、JavaScriptのファイルを読み込んだ
+- console.log()とコンソールでJavaScriptの動きを確認した
+- document.querySelector()で、言語切り替えボタンのためにscript.jsでhtmlの要素を見つけた
+- addEventListener("click", )で、ボタンが押されたときの処理を書いた
+- textContentで、画面の文字を書き換えた
+- if / elseで今の言語によって処理を分けた
 
 ### 苦戦したこと
 - 昨日行ったコミットにgmailが記録されてしまっていた\
@@ -37,3 +46,7 @@
   →qを押せば抜け出せる
 - 間違ったコミットができてしまった\
   →プッシュ前ならgit commit --amendで直せる
+- transitionを書いたのに反応しなかった\
+  →下線の表示には途中の状態がないのでtransitionが効かなかった。色を入れたら反応した。
+- 言語切り替えボタンを作る時に、複雑なコードで理解できなくなってしまった。\
+  →一度全て削除して最初から改めて書くことで理解した
