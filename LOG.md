@@ -19,3 +19,16 @@
 - cssの書き間違いが所々であった
   →書き終わった後に確認をする。
   →vscodeが出してくれる候補を活用する。
+
+
+## 2026/12/02
+
+### やったこと
+- コミットに記録されるuser.nameとuser.emailの設定
+- githubのリポジトリを自分のPCに持ってくる
+- git status今の状態を確認とgit diff変更の確認をした
+- git add / git commit / git pushでgithubに変更を届ける流れをやった
+
+### 苦戦したこと
+- 昨日行ったコミットにgmailが記録されてしまっていた
+  →--force-with-leaseで上書きすることで直した
