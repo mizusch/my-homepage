@@ -7,7 +7,7 @@
 https://mizusch.github.io/my-homepage/
 
 ## 使用した言語
-HTML, CSS (2026/12/01時点)
+HTML, CSS, JavaScript (2026/12/02時点)
 
 ## 学んだこと
 詳しくは、LOG.mdに残していきたいと考えています。
