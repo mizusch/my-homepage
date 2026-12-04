@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -19,27 +20,29 @@
             </ul>
         </nav>
 
+        <button class="exclang">言語切り替え</button>
+
         <h1>Contact</h1>
     </header>
 
     <main>
         <form class="box">
-            <p>※このフォームは使用できません。</p>
+            <p data-ja="※このフォームは使用できません。" data-en="This form is unavailable.">※このフォームは使用できません。</p>
             <p>
-                <label for="name">名前:</label>
+                <label for="name" data-ja="名前:" data-en="Name:">名前:</label>
                 <input type="text" id="name" name="user_name" />
             </p>
             <p>
-                <label for="mail">メールアドレス:</label>
+                <label for="mail" data-ja="メールアドレス:" data-en="Email:">メールアドレス:</label>
                 <input type="email" id="mail" name="user_email" />
             </p>
             <p>
-                <label for="msg">メッセージ:</label>
+                <label for="msg" data-ja="メッセージ:" data-en="Message:">メッセージ:</label>
                 <textarea id="msg" name="user_message"></textarea>
             </p>
 
             <p class="button">
-                <button type="submit">メッセージを送信</button>
+                <button type="submit" data-ja="メッセージを送信" data-en="Send a message">メッセージを送信</button>
             </p>
         </form>
     </main>

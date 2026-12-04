@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -19,27 +20,33 @@
             </ul>
         </nav>
 
+        <button class="exclang">言語切り替え</button>
+
         <h1>Portfolio</h1>
     </header>
 
     <main>
         <section class="box">
-            <h2>制作したもの！</h2>
+            <h2 data-ja="制作したもの！" data-en="Here's what I made!">制作したもの！</h2>
 
             <article>
                 <h3>Mizusch's homepage</h3>
-                <p>記念すべき最初の制作物！このサイトです！</p>
-                <h4>使用した技術</h4>
+                <p data-ja="記念すべき最初の制作物！このサイトです！" data-en="My very first project—a real milestone! This website!">
+                    記念すべき最初の制作物！このサイトです！</p>
+                <h4 data-ja="使用した技術" data-en="Technologies Used">使用した技術</h4>
                 <ul>
                     <li>HTML</li>
                     <li>CSS</li>
                     <li>JavaScript</li>
                 </ul>
-                <h4>意識したこと</h4>
-                <p>ほぼ初めてのプログラミングだったので、自分が読みやすいようにシンプルな中身にしつつ、自分が実装してみたい機能に挑戦してみました。</p>
-                <h4>リンク</h4>
-                <p><a href="index.html">サイトを見る</a></p>
-                <p><a href="https://github.com/mizusch/my-homepage" target="_blank" rel="noopener">ソースコード(GitHub)</a></p>
+                <h4 data-ja="意識したこと" data-en="What I Forcused On">意識したこと</h4>
+                <p data-ja="ほぼ初めてのプログラミングだったので、自分が読みやすいようにシンプルな中身にしつつ、自分が実装してみたい機能に挑戦してみました。"
+                    data-en="Since this was pretty much my first time programming, I kept the code simple so it would be easy for me to read, while also challenging myself to implement features I wanted to try.">
+                    ほぼ初めてのプログラミングだったので、自分が読みやすいようにシンプルな中身にしつつ、自分が実装してみたい機能に挑戦してみました。</p>
+                <h4 data-ja="リンク" data-en="Links">リンク</h4>
+                <p><a href="index.html" data-ja="サイトを見る" data-en="Visit the Site">サイトを見る</a></p>
+                <p><a href="https://github.com/mizusch/my-homepage" target="_blank" rel="noopener"
+                        data-ja="ソースコード(GitHub)" data-en="Source Code(GitHub)">ソースコード(GitHub)</a></p>
             </article>
         </section>
     </main>

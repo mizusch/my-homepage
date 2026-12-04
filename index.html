@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mizusch's home</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -19,28 +20,36 @@
             </ul>
         </nav>
 
+        <button class="exclang">言語切り替え</button>
+
         <h1>Mizusch's homepage</h1>
     </header>
 
     <main>
         <section class="box">
-            <h2>このサイトについて</h2>
-            <p>ここはMizuschが初めて作ったウェブサイトです。</p>
-            <p>初めて作ったのでいろいろごちゃついていると思いますが見ていってください！</p>
+            <h2 data-ja="このサイトについて" data-en="About this site">このサイトについて</h2>
+            <p data-ja="ここはMizuschが初めて作ったウェブサイトです。" data-en="This is the first website Mizusch ever created.">
+                ここはMizuschが初めて作ったウェブサイトです。</p>
+            <p data-ja="初めて作ったのでいろいろごちゃついていると思いますが見ていってください！"
+                data-en="This is my first time making this, so it's probably a bit messy, but please take a look!">
+                初めて作ったのでいろいろごちゃついていると思いますが見ていってください！</p>
         </section>
 
         <section class="box">
-            <h2>サイトの中身について</h2>
+            <h2 data-ja="サイトの中身について" data-en="About the Site's Content">サイトの中身について</h2>
 
             <dl>
-                <dt><a href="about.html">About</a></dt>
-                <dd>私について書かれている場所です！</dd>
+                <dt><a href="about.html" data-ja="私について" data-en="About">私について</a></dt>
+                <dd data-ja="私について書かれている場所です！" data-en="This is where you can read about me!">私について書かれている場所です！</dd>
 
-                <dt><a href="portfolio.html">ポートフォリオ</a></dt>
-                <dd>今後制作したものを載せていきます！</dd>
+                <dt><a href="portfolio.html" data-ja="ポートフォリオ" data-en="Portfolio">ポートフォリオ</a></dt>
+                <dd data-ja="今後制作したものを載せていきます！" data-en="I'll be posting my future creations here!">今後制作したものを載せていきます！
+                </dd>
 
-                <dt><a href="contact.html">連絡</a></dt>
-                <dd>連絡用に作りました！今のところ使えません！ただの飾りです！</dd>
+                <dt><a href="contact.html" data-ja="連絡" data-en="Contact">連絡</a></dt>
+                <dd data-ja="連絡用に作りました！今のところ使えません！ただの飾りです！"
+                    data-en="I made this for communication purposes! It doesn't work yet! It's just for decoration!">
+                    連絡用に作りました！今のところ使えません！ただの飾りです！</dd>
             </dl>
         </section>
     </main>
