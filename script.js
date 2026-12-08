@@ -4,18 +4,20 @@ const translatables = document.querySelectorAll("[data-en]");
 
 let currentLang = "ja";
 
+function applyLang(lang) {
+    translatables.forEach((element) => {
+        element.textContent = element.dataset[lang];
+    });
+}
+
 button.addEventListener("click", () => {
     if (currentLang === "ja") {
         // 英語にする
-        translatables.forEach((element) => {
-            element.textContent = element.dataset.en;
-        });
+        applyLang("en");
         currentLang = "en";
     } else {
         // 日本語にする
-        translatables.forEach((element) => {
-            element.textContent = element.dataset.ja;
-        });
+        applyLang("ja")
         currentLang = "ja";
     }
 });
