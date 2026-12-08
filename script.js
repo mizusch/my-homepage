@@ -1,4 +1,4 @@
-const button = document.querySelector(".exclang");
+const langSelect = document.querySelector(".lang-select");
 
 const translatables = document.querySelectorAll("[data-en]");
 
@@ -15,16 +15,10 @@ function applyLang(lang) {
 }
 
 applyLang(currentLang);
+langSelect.value = currentLang;
 
-button.addEventListener("click", () => {
-    if (currentLang === "ja") {
-        // 英語にする
-        applyLang("en");
-        currentLang = "en";
-    } else {
-        // 日本語にする
-        applyLang("ja");
-        currentLang = "ja";
-    }
+langSelect.addEventListener("change", () => {
+    currentLang = langSelect.value;
+    applyLang(currentLang);
     localStorage.setItem("my-homepage-lang", currentLang);
 });
