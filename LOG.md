@@ -75,9 +75,22 @@
 - 関数と引数、dataset[lang]で処理をまとめた
 - localStorage.setItem / getItemで、ページを移動しても言語を保てるようにした
 - document.documentElement.langで`<html lang=~~>`を切り替えるようにした
+- デザインのルールを決め、DESIGN.mdにまとめた
+- CSS変数を作成し、色を一か所で管理出来るようにした
+- ヘッダーを上部に固定した
+- デザインの白黒を反転できる機能を実装した。
+- 言語切り替えボタンと白黒反転ボタンを`<div>`でまとめた
 
 ### 苦戦したこと
 - currentLangに""をつけてしまい、"currentLang"で文字そのものが保存されてしまった\
   →""で囲むと文字になり、囲まないと箱の中身となることを理解して解決した
 - 関数の中でcurrentLangを使ってしまい、`<html lang>`が一つずつずれてしまった\
   →関数の中では引数を使うようにする
+- .boxでcolorとbackground-colorを間違えた
+  →文字はcolor、背景はbackground-color
+- 白黒反転機能を作成時に、保存"theme"と読み出し"color"で名前が違った
+  →コードの意味を理解して書き方を直した
+- elseでも"dark"にしていて、白に戻らずにずっと黒になっていた
+  →片方をwhiteに変更することで解決した
+- border-buttomに色だけ書いていたので線が出なかった
+  →太さと線の種類を書き足して解決した
