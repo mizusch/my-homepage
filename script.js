@@ -11,6 +11,7 @@ function applyLang(lang) {
     translatables.forEach((element) => {
         element.textContent = element.dataset[lang];
     });
+    document.documentElement.lang = lang;
 }
 
 applyLang(currentLang);
