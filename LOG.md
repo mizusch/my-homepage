@@ -77,7 +77,7 @@
 - document.documentElement.langで`<html lang=~~>`を切り替えるようにした
 
 ### 苦戦したこと
-- currentLangに""をつけてしまい、"currentLang"で文字そのものが保存されてしまった
-  →""で書こうと文字になり、囲まないと箱の中身となることを理解して解決した
-- 関数の中でcurrentLangを使ってしまい、`<html lang>`が一つずつずれてしまった
+- currentLangに""をつけてしまい、"currentLang"で文字そのものが保存されてしまった\
+  →""で囲むと文字になり、囲まないと箱の中身となることを理解して解決した
+- 関数の中でcurrentLangを使ってしまい、`<html lang>`が一つずつずれてしまった\
   →関数の中では引数を使うようにする
