@@ -22,3 +22,27 @@ langSelect.addEventListener("change", () => {
     applyLang(currentLang);
     localStorage.setItem("my-homepage-lang", currentLang);
 });
+
+
+const themeButton = document.querySelector(".dark-white");
+
+let currentTheme = localStorage.getItem("my-homepage-theme");
+if (currentTheme === null) {
+    currentTheme = "white";
+}
+
+function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+}
+
+applyTheme(currentTheme);
+
+themeButton.addEventListener("click", () => {
+    if (currentTheme === "white") {
+        currentTheme = "dark";
+    } else {
+        currentTheme = "white";
+    }
+    applyTheme(currentTheme);
+    localStorage.setItem("my-homepage-theme", currentTheme);
+});
