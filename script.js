@@ -28,7 +28,7 @@ const themeButton = document.querySelector(".dark-white");
 
 let currentTheme = localStorage.getItem("my-homepage-theme");
 if (currentTheme === null) {
-    currentTheme = "white";
+    currentTheme = "light";
 }
 
 function applyTheme(theme) {
@@ -38,10 +38,10 @@ function applyTheme(theme) {
 applyTheme(currentTheme);
 
 themeButton.addEventListener("click", () => {
-    if (currentTheme === "white") {
+    if (currentTheme === "light") {
         currentTheme = "dark";
     } else {
-        currentTheme = "white";
+        currentTheme = "light";
     }
     applyTheme(currentTheme);
     localStorage.setItem("my-homepage-theme", currentTheme);
