@@ -81,6 +81,11 @@ a:hover {
     color: var(--color-muted);
 }
 
+.menu a[aria-current="page"] {
+    font-weight: 700;
+    text-decoration: none;
+}
+
 .menu ul {
     display: flex;
     gap: var(--space-m);
