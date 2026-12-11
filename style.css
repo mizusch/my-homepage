@@ -109,3 +109,10 @@ a:hover {
         gap: var(--space-s);
     }
 }
+
+footer {
+    border-top: var(--color-border);
+    padding: var(--space-xl);
+    text-align: center;
+    color: var(--color-muted);
+}
