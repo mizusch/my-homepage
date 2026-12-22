@@ -7,7 +7,7 @@
 https://mizusch.github.io/my-homepage/
 
 ## 使用した技術
-HTML, CSS, JavaScript, Git, GitHub (2026/12/11時点)
+HTML, CSS, JavaScript, Git, GitHub (2026/12/22時点)
 
 ## 学んだこと
 詳しくは、LOG.mdに残していきたいと考えています。
@@ -19,3 +19,7 @@ HTML, CSS, JavaScript, Git, GitHub (2026/12/11時点)
 ## できるようになったこと
 - 言語切り替え
 - 白黒反転
+- スマホ対応にする
+- OGPの設定
+- 404ページの設定
+- Lighthouseでの検査
