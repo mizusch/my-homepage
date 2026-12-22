@@ -33,6 +33,7 @@ if (currentTheme === null) {
 
 function applyTheme(theme) {
     document.documentElement.dataset.theme = theme;
+    themeButton.setAttribute("aria-pressed", theme === "dark");
 }
 
 applyTheme(currentTheme);

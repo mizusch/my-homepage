@@ -51,6 +51,11 @@ header {
     align-items: center;
 }
 
+.dark-white[aria-pressed="true"] {
+    /* 黒版の時だけ効く */
+    color: whitesmoke;
+}
+
 main {
     padding: var(--space-m);
     max-width: 800px;
